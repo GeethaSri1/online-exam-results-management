@@ -1,0 +1,31 @@
+.center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f4f6f9;
+  padding: 100px;
+}
+
+.center h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+  color: #1976d2;
+}
+
+.center h3 {
+  font-size: 16px;
+  font-weight: normal;
+  color: #555;
+}
+
+.center a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.center a:hover {
+  text-decoration: underline;
+}

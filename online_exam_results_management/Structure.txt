@@ -1,0 +1,88 @@
+ARCITECTURE OF TH PROJECT:
+--------------------------------------
+
+STUDENT LOGIN:
+
+Home
+ ↓
+Register Student
+ ↓
+Login Student
+ ↓
+Available Exams (Java / Python / SpringBoot / etc...)
+ ↓
+Instructions
+ ↓
+Question Paper (Timer + Pagination)
+ ↓
+Auto / Manual Submit
+ ↓
+Result + Answer Review
+----------------------------------------------------
+TEACHER FLOW :
+
+Teacher Login
+ ↓
+Select Exam
+ ↓
+Add Questions
+
+-----------------------------------------------------
+
+/register        → Student Registration
+/login           → Student Login
+/exams           → Available Exams (after login)
+/instructions    → Exam Instructions
+/attempt/:id     → Question Paper
+
+---------------------------------------------------
+
+
+src/
+│
+├── api/
+│   ├── axiosInstance.ts
+│   ├── studentApi.ts
+│   ├── teacherApi.ts
+│   ├── examApi.ts
+│   ├── questionApi.ts
+│   └── attemptApi.ts
+│
+├── models/
+│   ├── Student.ts
+│   ├── Teacher.ts
+│   ├── Exam.ts
+│   ├── Question.ts
+│   └── ExamAttempt.ts
+│
+├── components/
+│   ├── Navbar.tsx
+│
+├── pages/
+│   ├── Home.tsx
+│   ├── Register.tsx
+│   ├── Login.tsx
+│   ├── Exams.tsx
+│   ├── Instructions.tsx
+│   ├── Attempt.tsx
+│
+│   └── teacher/
+│       ├── TeacherLogin.tsx
+│       ├── TeacherDashboard.tsx
+│       ├── CreateExam.tsx
+│       └── AddQuestions.tsx
+│
+├── routes/
+│   └── router.tsx
+│
+├── styles/
+│   ├── navbar.css
+│   ├── home.css
+│   ├── form.css
+│   ├── exams.css
+│   ├── instructions.css
+│   └── question.css
+│
+├── App.tsx
+├── main.tsx
+└── index.css

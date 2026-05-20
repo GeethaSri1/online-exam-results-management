@@ -1,0 +1,50 @@
+.instructions-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f6f9;
+}
+
+.instructions-card {
+  background: #ffffff;
+  width: 60%;
+  max-width: 700px;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.instructions-card h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.instructions-list {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.instructions-list li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #444;
+}
+
+.start-btn {
+  background-color: #1976d2;
+  color: #fff;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.start-btn:hover {
+  background-color: #125aa3;
+}
+
+

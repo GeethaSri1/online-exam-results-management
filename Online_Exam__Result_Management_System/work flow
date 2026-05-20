@@ -1,0 +1,220 @@
+create a student:
+
+POST:
+http://localhost:8080/Students
+
+{
+  "studentName": "Riyaz",
+  "rollNumber": "22MQ5A0422",
+  "email": "riyaz@gmail.com",
+  "yearOfStudy": "4th year",
+  "isActive": true,
+  "isDeleted": false
+}
+
+--------------------------------------------
+GET ALL STUDENTS:
+http://localhost:8080/Students
+
+---------------------------------------------
+GET STUDENT BY NUMBER:
+
+http://localhost:8080/Students/22MQ5A0422
+--------------------------------------------
+DELETE A STUDENT BY NUMBER :
+
+http://localhost:8080/Students/21MH1A0463
+
+-----------------------------------------------
+
+
+POST EXAMS :
+http://localhost:8080/exams
+
+{
+  "id": "EXAM2",
+  "subjectName": "python",
+  "dateOfExam": "2026-01-30",
+  "examDuration": "01:30:00",
+  "noOfQuestions": 20,
+  "cutoffMarks": 10,
+  "isActive": true
+}
+
+
+-----------------------------------------------------
+GET ALL EXAMS:
+
+http://localhost:8080/exams
+---------------------------------------
+GET EXAM BY ITS NAME:
+http://localhost:8080/exams/python
+
+-----------------------------------------------------
+DELETE A EXAM BY ITS NAME:
+http://localhost:8080/exams/English
+
+--------------------------------------------------
+
+
+
+POST QUESTIONS:
+
+http://localhost:8080/questions/exam/EXAM2
+
+NO.OF QUESTIONS...
+
+-----------------------------------------------------------
+
+GET ALL QUESTIONS:
+http://localhost:8080/questions
+
+-----------------------------------------------------
+GET QUESTIONS By EXam Id:
+
+http://localhost:8080/questions/exam/{EXAM ID}
+------------------------------------------------------
+
+
+
+
+EXAM ATTEMPT:
+
+POST : http://localhost:8080/examAttempt/start/22MQ5A0422/python
+
+--------------------------------------------------------------------------
+
+
+SUBMIT EXAM :
+http://localhost:8080/examAttempt/submit?attemptId=694d126f33b97f373741062b
+
+
+______________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+
+OVERVIEW OF PROJECT ::
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ALL BACKEND API ENDPOINTS
+===============================================================
+STUDENT APIs
+
+Register Student
+POST /students
+
+Request Body:
+{
+"rollNumber": "21MH1A001",
+"studentName": "Siva"
+}
+
+Response:
+{
+"id": "abc123",
+"rollNumber": "21MH1A001",
+"studentName": "Siva",
+"isActive": true
+}
+
+Get All Students
+GET /students
+
+Get Students with Pagination
+GET /students/paged?page=0&size=5&sortBy=rollNumber
+
+Get Student by Roll Number
+GET /students/{rollNumber}
+
+Delete Student
+DELETE /students/{rollNumber}
+-----------------------------------------------------------------------------------------------------------------------
+EXAM APIs
+
+Create Exam
+POST /exams
+
+Request Body:
+{
+"subjectName": "Java",
+"dateOfExam": "2025-02-10",
+"examDuration": "01:00",
+"noOfQuestions": 10,
+"cutoffMarks": 5,
+"isActive": true
+}
+
+Get All Exams
+GET /exams
+
+Get Exams with Pagination
+GET /exams/paged?page=0&size=5&sortBy=subjectName
+
+Get Exam by Subject Name
+GET /exams/{subjectName}
+
+Get Exam with Questions
+GET /exams/{examId}/full
+
+
+Delete Exam
+DELETE /exams/{subjectName}
+___________________________________________________________________________________________________________________________________________________
+QUESTIONS APIs
+
+Add Questions to Exam
+POST /questions/exam/{examId}
+
+Request Body:
+[
+{
+"questionText": "What is Java?",
+"optionA": "Language",
+"optionB": "OS",
+"optionC": "DB",
+"optionD": "Browser",
+"correctAnswer": "A"
+}
+]
+
+Get All Questions
+GET /questions
+
+Get Questions with Pagination
+GET /questions/paged?page=0&size=5&sortBy=questionText
+
+Get Questions for Exam Attempt
+GET /questions/examattempt/{attemptId}
+
+Delete Question
+DELETE /questions/{id}
+_________________________________________________________________________________________________________________________________________________________
+EXAM ATTEMPT APIs
+
+Start Exam
+POST /exam-attempt/start
+
+Request Body:
+{
+"studentId": "STU1",
+"examId": "EXAM1"
+}
+
+Submit Exam
+POST /exam-attempt/submit/{attemptId}
+
+Request Body:
+["A", "B", "C", "D"]
+_________________________________________________________________________________________________________________________
+
+
+
+
+
+
+
+
+
+
+

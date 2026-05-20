@@ -1,0 +1,492 @@
+.teacher-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.teacher-login {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.teacher-page h2,
+.teacher-login h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.question-card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border-left: 4px solid #3498db;
+}
+
+.question-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.question-header h4 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 16px;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+.delete-btn:active {
+  transform: scale(0.95);
+}
+
+.teacher-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.teacher-btn.secondary {
+  background: #2ecc71;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.error-text {
+  text-align: center;
+  color: red;
+  margin-top: 50px;
+}
+
+
+/* ===============================
+   EXISTING EXAMS LIST (TEACHER)
+   =============================== */
+
+.existing-exams {
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.existing-exams h3 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.exams-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.exams-header h3 {
+  margin-bottom: 0;
+  flex: 1;
+  min-width: 150px;
+}
+
+.search-box {
+  position: relative;
+  flex: 1;
+  min-width: 250px;
+  max-width: 400px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 35px 10px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 8px rgba(52, 152, 219, 0.2);
+}
+
+.search-input::placeholder {
+  color: #999;
+}
+
+.clear-search {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #999;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 5px;
+  transition: color 0.2s ease;
+}
+
+.clear-search:hover {
+  color: #333;
+}
+
+.no-results {
+  text-align: center;
+  color: #888;
+  padding: 20px;
+  font-size: 15px;
+  font-style: italic;
+}
+
+/* Table styling */
+.existing-exams table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+/* Table header */
+.existing-exams thead {
+  background-color: #f4f6f8;
+}
+
+.existing-exams th {
+  padding: 10px 12px;
+  text-align: left;
+  color: #34495e;
+  font-weight: 600;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+/* Table body */
+.existing-exams td {
+  padding: 10px 12px;
+  color: #2c3e50;
+  border-bottom: 1px solid #eaeaea;
+}
+
+/* Row hover effect */
+.existing-exams tbody tr:hover {
+  background-color: #f9fbfc;
+}
+
+.existing-exams td.created-by {
+  color: #7f8c8d;
+  font-style: italic;
+  font-size: 13px;
+}
+
+/* Empty state (optional if you add later) */
+.existing-exams .empty-text {
+  text-align: center;
+  color: #888;
+  padding: 15px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 8px 12px;
+  font-size: 13px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+}
+
+.add-btn {
+  background-color: #3498db;
+  color: white;
+}
+
+.add-btn:hover {
+  background-color: #2980b9;
+}
+
+.manage-btn {
+  background-color: #f39c12;
+  color: white;
+}
+
+.manage-btn:hover {
+  background-color: #e67e22;
+}
+
+.results-btn {
+  background-color: #27ae60;
+  color: white;
+}
+
+.results-btn:hover {
+  background-color: #229954;
+}
+
+.delete-exam-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.delete-exam-btn:hover {
+  background-color: #c0392b;
+}
+
+
+.teacher-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.teacher-page h2 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.teacher-page input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.teacher-btn {
+  padding: 10px 18px;
+  background-color: #1976d2;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.teacher-btn:hover {
+  background-color: #1565c0;
+}
+
+/* Error text */
+.error-text {
+  color: red;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Page header with title and back button */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.page-header h2 {
+  margin: 0;
+  flex: 1;
+}
+
+.back-btn {
+  background-color: #95a5a6;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #7f8c8d;
+}
+
+/* Questions list container */
+.questions-list {
+  margin-top: 20px;
+}
+
+/* Question display card */
+.question-display-card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border-left: 4px solid #3498db;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.question-display-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.question-display-header h4 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.delete-btn-sm {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.delete-btn-sm:hover:not(:disabled) {
+  background-color: #c0392b;
+}
+
+.delete-btn-sm:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.question-display-content {
+  color: #2c3e50;
+}
+
+.question-text {
+  margin: 0 0 15px 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #1c2833;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.option {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.option-label {
+  font-weight: 600;
+  color: #3498db;
+  min-width: 25px;
+}
+
+.option span:last-child {
+  flex: 1;
+  word-wrap: break-word;
+}
+
+.correct-answer {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid #e0e0e0;
+  color: #27ae60;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.answer-badge {
+  display: inline-block;
+  margin-left: 8px;
+  background-color: #27ae60;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* Form actions */
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 30px;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+  
+  .action-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
